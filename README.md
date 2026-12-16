@@ -6,7 +6,7 @@ A stochastic, physiology-based digital twin model of hemostasis and oxygenation 
 - Usage
 
 ## Introduction
-This folder contains 1 directory. The directory "Script_and_HelperFunctions" contains the files that are necessary to run the simulation of a bleeding patient with resuscitation. Each file is labelled according to the figure that they are used to produce, with additional files that don't have a "FigX..." designation as additional helper functions needed to run each script.
+This folder contains 1 directory. The directory "Script_and_HelperFunctions" contains the files that are necessary to run the simulation of a bleeding patient with resuscitation. Each file is labelled according to the figure that they are used to produce, with additional files that don't have a "FigX..." designation as additional helper functions needed to run each script. runner_lib.sh and Unix_WorkStation_Sub.sh are included as frameworks for running the simulation on a HPC system.
 
 We believe this is all that is needed to run the script. Please reach out if there is a file that is accidentally missing. Upon final publication these scripts will be published to our github page for open access and included as an appendix.
 
